@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="布阵三国 · 单机三国卡牌游戏作品集一页">
+<title>布阵三国 · 作品集一页</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1122px; height: 794px; background: #f4ecdc; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    color: #241f18;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  :root {
+    --paper: #f4ecdc;
+    --ink: #241f18;
+    --muted: #6f5d46;
+    --line: #c8b28d;
+    --line2: #ddcdae;
+    --red: #a83a2e;
+    --gold: #a67c2e;
+    --jade: #3d6f56;
+    --blue: #3d5f7e;
+  }
+  .page {
+    position: relative;
+    width: 1122px;
+    height: 794px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 14% 12%, rgba(255,255,255,.62), transparent 34%),
+      radial-gradient(circle at 88% 82%, rgba(168,58,46,.045), transparent 38%),
+      repeating-linear-gradient(0deg, rgba(90,70,45,.022) 0 1px, transparent 1px 4px),
+      var(--paper);
+  }
+  .page::after {
+    content: "三";
+    position: absolute; right: 22px; bottom: 26px;
+    font-family: "KaiTi", "STKaiti", serif; font-size: 190px;
+    color: rgba(168,58,46,.045); line-height: 1;
+    pointer-events: none;
+  }
+
+  /* ---------- masthead ---------- */
+  .masthead {
+    position: relative;
+    height: 84px;
+    display: flex; align-items: center; gap: 15px;
+    padding: 0 34px;
+    background: #211b15;
+    color: #f2e6cf;
+    z-index: 2;
+  }
+  .masthead::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, var(--red) 0 14%, #b4842f 34%, rgba(180,132,47,.12) 78%, transparent 100%);
+  }
+  .seal {
+    width: 46px; height: 46px; flex: none;
+    display: flex; align-items: center; justify-content: center;
+    background: #8f2f26;
+    border: 1px solid #d6b36b;
+    box-shadow: inset 0 0 0 3px rgba(255,241,211,.13);
+    font-family: "KaiTi", "STKaiti", serif;
+    font-size: 29px; color: #f7e9d0;
+    letter-spacing: 0;
+  }
+  .brand { min-width: 0; }
+  .kicker {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 8px; letter-spacing: 2.2px; color: #bda77e;
+    text-transform: uppercase; margin-bottom: 1px;
+  }
+  .brand h1 {
+    font-family: "KaiTi", "STKaiti", serif;
+    font-size: 30px; line-height: 1.05; letter-spacing: 4px;
+    color: #f8ecd6; font-weight: 700;
+  }
+  .tagline {
+    margin-top: 3px;
+    font-size: 9px; letter-spacing: 1.2px; color: #cbb894;
+  }
+  .masthead .meta {
+    margin-left: auto; text-align: right;
+    font-size: 8px; line-height: 1.75; color: #c3af89;
+    letter-spacing: .4px;
+  }
+  .masthead .meta b { color: #e7c987; font-weight: 600; font-size: 9px; }
+  .masthead .meta .thin { color: #9d8b6d; }
+
+  /* ---------- body ---------- */
+  .body {
+    position: absolute; top: 84px; left: 34px; right: 34px; bottom: 32px;
+    display: flex; gap: 22px;
+  }
+  .left { width: 536px; flex: none; display: flex; flex-direction: column; }
+  .right { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+  .sec-head {
+    display: flex; align-items: baseline; gap: 7px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px; margin-bottom: 7px;
+  }
+  .sec-no {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 8.5px; letter-spacing: 1px; color: var(--red);
+    border: 1px solid rgba(168,58,46,.45);
+    padding: 1px 4px 0;
+  }
+  .sec-head h2 { font-size: 14.5px; line-height: 1.2; letter-spacing: 1.5px; font-weight: 700; }
+  .sec-en {
+    margin-left: auto;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 7.5px; letter-spacing: 1.8px; color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  /* ---------- 01 loop ---------- */
+  .loop {
+    position: relative;
+    display: flex; justify-content: space-between;
+    min-height: 88px;
+    padding: 3px 2px 0;
+  }
+  .loop::before {
+    content: "";
+    position: absolute; left: 18px; right: 18px; top: 18px;
+    height: 1px; background: var(--line2);
+  }
+  .step { width: 98px; text-align: center; position: relative; }
+  .dot {
+    position: relative; z-index: 1;
+    width: 30px; height: 30px; margin: 0 auto 5px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+    background: var(--paper);
+    border: 1px solid var(--red);
+    box-shadow: 0 0 0 3px var(--paper);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 9px; color: var(--red); letter-spacing: .5px;
+  }
+  .step:nth-child(2) .dot { border-color: var(--gold); color: var(--gold); }
+  .step:nth-child(3) .dot { border-color: var(--jade); color: var(--jade); }
+  .step:nth-child(4) .dot { border-color: var(--blue); color: var(--blue); }
+  .step:nth-child(5) .dot { border-color: #8b5d3b; color: #8b5d3b; }
+  .step .name { font-size: 11px; font-weight: 700; letter-spacing: 1px; line-height: 1.2; }
+  .step .desc { margin-top: 2px; font-size: 7.5px; line-height: 1.5; color: var(--muted); }
+  .loop-note {
+    display: flex; align-items: center; gap: 6px;
+    margin-top: 4px; font-size: 7.5px; color: var(--muted);
+    letter-spacing: .2px;
+  }
+  .loop-note::before { content: "↺"; color: var(--red); font-size: 12px; line-height: 1; }
+
+  /* ---------- 02 systems ---------- */
+  .sys-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 6px 10px;
+  }
+  .sys {
+    min-height: 78px;
+    padding: 5px 8px 5px 9px;
+    border-left: 2px solid var(--gold);
+    background: linear-gradient(90deg, rgba(255,255,255,.42), rgba(255,255,255,.08));
+    border-bottom: 1px solid rgba(200,178,141,.38);
+  }
+  .sys:nth-child(3n+1) { border-left-color: var(--red); }
+  .sys:nth-child(3n+2) { border-left-color: var(--jade); }
+  .sys h3 {
+    font-size: 10px; line-height: 1.25; letter-spacing: .5px;
+    color: #2b2419; margin-bottom: 2px;
+  }
+  .sys h3 em {
+    font-style: normal; font-family: Georgia, serif;
+    font-size: 7.2px; color: var(--muted); margin-left: 4px; letter-spacing: .5px;
+  }
+  .sys p {
+    font-size: 8.1px; line-height: 1.52; color: var(--muted);
+    text-align: justify;
+  }
+
+  /* ---------- 03 numbers ---------- */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 6px 0 5px;
+    margin-bottom: 5px;
+  }
+  .stat { text-align: center; border-right: 1px solid var(--line2); }
+  .stat:last-child { border-right: 0; }
+  .stat b {
+    display: block; font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px; line-height: 1; color: var(--red); font-weight: 600;
+  }
+  .stat span {
+    display: block; margin-top: 2px;
+    font-size: 7.5px; letter-spacing: 1px; color: var(--muted);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 8.1px; }
+  td {
+    padding: 3px 0; border-bottom: 1px dotted var(--line);
+    vertical-align: top; line-height: 1.45;
+  }
+  td:first-child { width: 68px; color: var(--muted); letter-spacing: .5px; }
+  td:last-child { text-align: right; color: #342b20; font-variant-numeric: tabular-nums; }
+
+  .valid {
+    margin-top: 7px;
+    display: flex; gap: 8px; align-items: baseline;
+    padding: 6px 9px;
+    border: 1px solid rgba(61,111,86,.28);
+    background: rgba(61,111,86,.055);
+    font-size: 7.6px; line-height: 1.55; color: #4a3c2b;
+  }
+  .valid b { color: var(--jade); font-weight: 600; }
+  .valid .vlabel {
+    flex: none; font-size: 7.3px; letter-spacing: 2px; color: var(--jade);
+    border-right: 1px solid rgba(61,111,86,.3); padding-right: 8px;
+  }
+
+  .note {
+    margin-top: 7px;
+    border-left: 3px solid var(--red);
+    padding: 6px 10px 6px 11px;
+    background: rgba(168,58,46,.045);
+  }
+  .note b {
+    display: block; font-size: 8.8px; letter-spacing: 2px;
+    color: var(--red); margin-bottom: 2px;
+  }
+  .note p { font-size: 8px; line-height: 1.56; color: #4a3c2b; text-align: justify; }
+
+  /* ---------- right visuals ---------- */
+  .right .sec-head { margin-bottom: 6px; }
+  .shot {
+    position: relative; overflow: hidden;
+    border: 1px solid #8f7a58;
+    background: #12100d;
+    box-shadow: 0 2px 0 rgba(90,70,45,.12);
+  }
+  .shot img { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(1.12) saturate(1.06); }
+  .shot.big { height: 330px; }
+  .shot.big img { object-position: center 45%; }
+  .shot .cap {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+    padding: 16px 10px 7px;
+    background: linear-gradient(180deg, transparent, rgba(10,9,7,.92));
+    color: #eadfc8; font-size: 7.7px; letter-spacing: .4px;
+  }
+  .shot .cap b { color: #e3bd72; font-weight: 600; letter-spacing: 1px; }
+  .shot .cap span { color: #a99a80; font-size: 6.8px; }
+
+  .quote {
+    margin: 7px 0 7px;
+    padding: 6px 10px 6px 12px;
+    border-left: 2px solid var(--gold);
+    background: rgba(255,255,255,.32);
+    font-size: 7.7px; line-height: 1.6; color: #4a3b2a;
+    text-align: justify;
+  }
+  .quote b { color: var(--red); font-weight: 600; }
+
+  .shots2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .shot.small {
+    height: 178px; display: flex; align-items: center; justify-content: center;
+  }
+  .shot.small img {
+    width: 100%; height: 100%; object-fit: contain;
+    filter: brightness(1.18) saturate(1.08);
+  }
+  .shots2 .cap2 {
+    margin-top: 4px; font-size: 7px; line-height: 1.45; color: var(--muted);
+    letter-spacing: .2px;
+  }
+  .shots2 .cap2 b { color: #3b3022; font-weight: 600; }
+
+  .stack {
+    display: flex; gap: 5px; flex-wrap: wrap;
+    margin-top: 9px;
+  }
+  .stack span {
+    font-size: 6.4px; letter-spacing: .4px; color: var(--muted);
+    border: 1px solid var(--line2); background: rgba(255,255,255,.24);
+    padding: 1px 5px 2px;
+  }
+
+  .tech {
+    margin-top: 7px;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    padding-top: 5px;
+  }
+  .tech div {
+    text-align: center; border-right: 1px solid var(--line2);
+    font-size: 6.8px; line-height: 1.4; color: var(--muted);
+  }
+  .tech div:last-child { border-right: 0; }
+  .tech b {
+    display: block; font-family: Georgia, serif; font-size: 12.5px;
+    color: #3b3022; font-weight: 600; line-height: 1.1;
+  }
+
+  /* ---------- footer ---------- */
+  .footer {
+    position: absolute; left: 34px; right: 34px; bottom: 0; height: 32px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 6.7px; color: var(--muted); letter-spacing: .2px;
+    z-index: 2;
+  }
+  .footer b { color: var(--red); font-weight: 600; }
+  .footer .r { text-align: right; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="seal">三</div>
+    <div class="brand">
+      <div class="kicker">PORTFOLIO 01 · 2026 · SOLO PROJECT</div>
+      <h1>布阵三国</h1>
+      <div class="tagline">单机三国卡牌 · 战前布阵 × 自动回合战斗</div>
+    </div>
+    <div class="meta">
+      <div><b>独立开发 · 系统 / UI / 数值</b></div>
+      <div>原生 HTML / CSS / JavaScript</div>
+      <div class="thin">0 依赖 · 纯离线 · 自定义战斗引擎</div>
+      <div class="thin">DOM 渲染 · localStorage 存档 · 无框架</div>
+    </div>
+  </header>
+
+  <main class="body">
+
+    <section class="left">
+      <div class="sec-head">
+        <span class="sec-no">01</span>
+        <h2>核心循环</h2>
+        <span class="sec-en">Core Loop</span>
+      </div>
+      <div class="loop">
+        <div class="step">
+          <div class="dot">01</div>
+          <div class="name">招募</div>
+          <div class="desc">玉璧抽将<br>重复转碎片</div>
+        </div>
+        <div class="step">
+          <div class="dot">02</div>
+          <div class="name">养成</div>
+          <div class="desc">金铢升级<br>碎片升星</div>
+        </div>
+        <div class="step">
+          <div class="dot">03</div>
+          <div class="name">布阵</div>
+          <div class="desc">3×4 格<br>兵种 + 羁绊</div>
+        </div>
+        <div class="step">
+          <div class="dot">04</div>
+          <div class="name">战斗</div>
+          <div class="desc">自动回合<br>行动条 / CD</div>
+        </div>
+        <div class="step">
+          <div class="dot">05</div>
+          <div class="name">战利品</div>
+          <div class="desc">首通资源<br>武将 / 剧情</div>
+        </div>
+      </div>
+      <div class="loop-note">资源 → 战力 → 更高关卡：目标单局 3–5 分钟，回到招募形成闭环。</div>
+
+      <div class="sec-head" style="margin-top:10px;">
+        <span class="sec-no">02</span>
+        <h2>系统拆解</h2>
+        <span class="sec-en">System Breakdown</span>
+      </div>
+      <div class="sys-grid">
+        <div class="sys">
+          <h3>布阵 / 站位 <em>FORMATION</em></h3>
+          <p>3 行 × 4 列，最多 6 人；前中后三排，轻骑/重骑 45% 概率绕后。</p>
+        </div>
+        <div class="sys">
+          <h3>战斗 / 行动条 <em>BATTLE</em></h3>
+          <p>速度累积至 100 出手；40 回合上限；6 兵种克制 +30%，技能释放率 72%。</p>
+        </div>
+        <div class="sys">
+          <h3>技能 / 羁绊 <em>SKILL &amp; BOND</em></h3>
+          <p>29 主动 + 19 被动；13 组羁绊，2/3/5 人档位，攻防智兵与治疗加算。</p>
+        </div>
+        <div class="sys">
+          <h3>养成 / 星级 <em>GROWTH</em></h3>
+          <p>升级耗金 60+25L；升星碎片 ×2，每星 +12% 全属性、+10 级上限。</p>
+        </div>
+        <div class="sys">
+          <h3>抽卡 / 保底 <em>GACHA</em></h3>
+          <p>SSR 3% / SR 22% / R 75%；45 软 / 60 硬保底；十连必 SR+。</p>
+        </div>
+        <div class="sys">
+          <h3>存档 / 离线 <em>SAVE</em></h3>
+          <p>localStorage 自动存档；JSON 导入/导出；旧档字段迁移，0 网络请求。</p>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top:10px;">
+        <span class="sec-no">03</span>
+        <h2>数值摘要</h2>
+        <span class="sec-en">Numbers</span>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>64</b><span>武将</span></div>
+        <div class="stat"><b>48</b><span>技能</span></div>
+        <div class="stat"><b>13</b><span>羁绊</span></div>
+        <div class="stat"><b>30</b><span>关卡</span></div>
+      </div>
+      <table>
+        <tr><td>初始资源</td><td>金 2,000 · 玉 800 · 军令 20</td></tr>
+        <tr><td>抽卡 / 保底</td><td>单抽 160 · 十连 1,440 玉 · 45 软 / 60 硬</td></tr>
+        <tr><td>武将池</td><td>SSR 13 · SR 23 · R 28</td></tr>
+        <tr><td>养成 / 上限</td><td>Lv1→20 5,890 金 · 6 星 70 级</td></tr>
+      </table>
+
+      <div class="valid">
+        <span class="vlabel">验证</span>
+        <span>900 场自动战斗模拟 <b>0 异常</b> · UI 冒烟 <b>0 错误</b> · <b>29/29</b> 主动技能覆盖 · 10,000 抽实测 SSR <b>3.99%</b></span>
+      </div>
+
+      <div class="note">
+        <b>设计取舍</b>
+        <p>不做实时操作，把决策前置到布阵：站位、兵种与羁绊在开战前就分出优势；战斗用行动条、技能 CD 与状态图标自动演出，战报可复盘。</p>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="sec-head">
+        <span class="sec-no">IN-GAME</span>
+        <h2>实机画面</h2>
+        <span class="sec-en">Screens</span>
+      </div>
+
+      <figure class="shot big">
+        <img src="images/battle.jpg" alt="布阵三国战斗界面">
+        <figcaption class="cap">
+          <b>战斗 · 火烧赤壁</b>
+          <span>3×4 战场 / 行动条 / 状态图标 / 战报</span>
+        </figcaption>
+      </figure>
+
+      <div class="quote">
+        <b>“先布阵，再看戏。”</b> 把「布阵」从形式做成决策：位置、兵种克制与羁绊共同决定战前胜负；战斗则用行动条、技能 CD 与状态图标，把自动回合打得可读、可复盘。
+      </div>
+
+      <div class="shots2">
+        <figure>
+          <div class="shot small"><img src="images/deploy.jpg" alt="布阵界面"></div>
+          <div class="cap2"><b>布阵</b> · 兵种推荐站位 + 羁绊预览</div>
+        </figure>
+        <figure>
+          <div class="shot small"><img src="images/heroes.jpg" alt="武将列表"></div>
+          <div class="cap2"><b>武将</b> · 64 名 / 势力 / 兵种 / 稀有度</div>
+        </figure>
+      </div>
+
+      <div class="stack">
+        <span>原生 JavaScript</span><span>DOM 渲染</span><span>CSS Grid / Flex</span><span>localStorage</span><span>Chrome Headless 测试</span>
+      </div>
+
+      <div class="tech">
+        <div><b>3,390</b>行代码</div>
+        <div><b>4.3 MB</b>开源素材</div>
+        <div><b>900</b>场模拟 / 0 异常</div>
+        <div><b>29/29</b>主动技能覆盖</div>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="footer">
+    <div>素材：<b>CC0</b> / Public Domain / CC BY 3.0 · 来源与授权见 assets/ATTRIBUTION.md</div>
+    <div class="r">布阵三国 · 单机三国卡牌 Demo · 2026</div>
+  </footer>
+
+</div>
+</body>
+</html>
