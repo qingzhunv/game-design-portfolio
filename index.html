@@ -8,17 +8,18 @@
     :root{--ink:#203341;--muted:#657681;--blue:#0878bf;--line:#dce7ec;--bg:#f5f8fa}
     *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.7}
     .wrap{max-width:1060px;margin:0 auto;padding:34px 20px 60px}.hero{padding:38px 42px;color:#fff;background:linear-gradient(135deg,#0d5f82,#1491bd);border-radius:18px;box-shadow:0 12px 30px #0c567022}h1{margin:0;font-size:35px}.hero p{margin:5px 0;color:#e8f8ff}.sub{font-size:15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:280px}.card .bar{height:7px;background:var(--blue)}.card .body{padding:22px}.card h2{margin:0 0 6px;font-size:21px}.card p{color:var(--muted);font-size:14px}.card a{display:inline-block;margin-top:auto;padding:9px 14px;background:var(--blue);color:#fff;text-decoration:none;border-radius:8px}.meta{font-size:13px;color:var(--muted)}section{margin-top:22px;background:#fff;padding:24px 28px;border:1px solid var(--line);border-radius:14px}h3{margin:0 0 8px;color:var(--blue)}.note{border-left:4px solid var(--blue);padding:12px 15px;background:#f1f8fb;color:#41535d}footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:28px 24px}}
+    .card .body{flex:1;display:flex;flex-direction:column}.card a{align-self:flex-start}.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.card h2{font-size:20px}
   </style>
 </head>
 <body>
 <main class="wrap">
   <header class="hero"><h1>糜佩航｜游戏策划作品集</h1><p class="sub">系统策划 / 战斗策划 / 前期体验</p><p>从规则设计、数值验证到可运行原型和前期体验拆解</p></header>
   <div class="grid">
-    <article class="card"><div class="bar"></div><div class="body"><h2>Warline: Sniper Squad</h2><div class="meta">前期体验实测与系统拆解</div><p>约 130 分钟一手体验，包含逐分钟节奏、首日任务链、建筑互锁、付费点、数值计算和实验设计。</p><a href="warline/index.html">查看拆解页</a></div></article>
-    <article class="card"><div class="bar" style="background:#ef8e3c"></div><div class="body"><h2>土豆突围</h2><div class="meta">本地肉鸽动作原型</div><p>80 把武器、180 件道具、7 名角色、21 波配置，包含商店构筑、武器特效、暂停和 Windows / Android 导出。</p><a href="spud/index.html">查看原型页</a></div></article>
-    <article class="card"><div class="bar" style="background:#a83a2e"></div><div class="body"><h2>布阵三国</h2><div class="meta">单机卡牌布阵游戏</div><p>3×4 布阵、兵种克制、羁绊和自动战斗验证，完成 64 名武将、48 门技能和 30 关内容配置。</p><a href="buzhen/index.html">查看拆解页</a></div></article>
+    <article class="card"><div class="bar"></div><img src="assets/warline-cover.jpg" alt="Warline: Sniper Squad实机画面"><div class="body"><h2>Warline: Sniper Squad</h2><div class="meta">前期体验实测与系统拆解</div><p>首日实测约 130 分钟，包含逐分钟节奏、首日任务链、建筑互锁、付费点、数值计算和实验设计。</p><a href="warline/index.html">查看拆解页</a></div></article>
+    <article class="card"><div class="bar" style="background:#ef8e3c"></div><img src="assets/spud-combat.png" alt="土豆突围实机画面"><div class="body"><h2>土豆突围</h2><div class="meta">本地肉鸽动作原型</div><p>80 把武器、180 件道具、6 名角色、20 波战斗、7 类敌人，包含商店构筑、武器特效、暂停和 Windows / Android 导出。</p><a href="spud/index.html">查看原型页</a></div></article>
+    <article class="card"><div class="bar" style="background:#a83a2e"></div><img src="buzhen/images/battle.jpg" alt="布阵三国实机画面"><div class="body"><h2>布阵三国</h2><div class="meta">单机卡牌布阵游戏</div><p>3×4 布阵、兵种克制、羁绊和自动战斗验证，完成 64 名武将、48 门技能和 30 关内容配置。</p><a href="buzhen/index.html">查看拆解页</a></div></article>
   </div>
-  <section><h3>关于我</h3><p>糜佩航，电子信息（生物医学工程）硕士在读。具备康复治疗学与工程背景，使用 Unity、Godot、Python 和数据驱动配置完成个人游戏原型，能够输出系统拆解、数值分析、测试记录和作品说明。</p><div class="note">投递岗位建议从项目页进入。网页中的报告和图片均为相对路径，部署时请上传整个站点文件夹。</div></section>
+  <section><h3>关于我</h3><p>糜佩航，电子信息（生物医学工程）硕士在读。具备康复治疗学与工程背景，使用 Unity、Godot、Python 和数据驱动配置完成个人游戏原型，能够输出系统拆解、数值分析、测试记录和作品说明。</p></section>
   <section><h3>联系信息</h3><p>电话 17851180474　邮箱 17851180474@163.com</p></section>
   <section><h3>简历</h3><p>简历页面包含教育背景、工具能力、项目经历和 SLG 游戏经历。</p><a href="resume/index.html" style="display:inline-block;padding:9px 14px;background:#0878bf;color:#fff;text-decoration:none;border-radius:8px">查看简历页</a></section>
   <footer>糜佩航｜个人游戏策划作品集</footer>

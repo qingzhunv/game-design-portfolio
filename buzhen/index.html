@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="布阵三国 · 单机三国卡牌游戏作品集一页">
 <title>布阵三国 · 作品集一页</title>
 <style>
@@ -316,6 +317,9 @@
   }
   .footer b { color: var(--red); font-weight: 600; }
   .footer .r { text-align: right; }
+  .shot a{display:block;width:100%;height:100%}.cap{pointer-events:none}a{color:inherit}
+  @media screen{body,html{max-width:100%;width:auto;height:auto}.page{margin:auto;width:min(100%,1350px);height:auto;overflow:visible}.body,.footer{position:static;margin:20px 3%}.left,.right{width:calc(50% - 11px);min-width:0}.step{width:19%}.sys p,.note p,.quote,.valid,.valid .vlabel,.loop-note,.step .desc,td,.shots2 .cap2,.shot .cap,.shot .cap span,.stack span,.tech div,.stat span,.footer{font-size:12px}.sys h3,.step .name,.note b{font-size:14px}.sec-head h2{font-size:18px}.shot.big,.shot.small{height:auto}.shot img{height:auto;filter:none}.cap{position:static;background:#211b15;padding:9px;flex-wrap:wrap}.page:after{display:none}.footer{height:auto;padding:12px 0;gap:10px;flex-wrap:wrap}}
+  @media screen and (max-width:850px){.body{display:block}.left,.right{width:100%}.right{margin-top:24px}.masthead{padding:0 4%}.meta,.sec-en{display:none}.step .desc{font-size:10px}.step .name{font-size:12px}.loop-note{margin-top:12px}.sys-grid,.shots2{grid-template-columns:1fr}.stats{gap:4px}.stat span{letter-spacing:0}.tagline{letter-spacing:0}.valid{line-height:1.7}.footer .r{text-align:left}}
 </style>
 </head>
 <body>
@@ -385,7 +389,7 @@
         </div>
         <div class="sys">
           <h3>战斗 / 行动条 <em>BATTLE</em></h3>
-          <p>速度累积至 100 出手；40 回合上限；6 兵种克制 +30%，技能释放率 72%。</p>
+          <p>速度累积至 100 出手；40 回合上限；6 兵种克制 +30%，有可用技能时，72% 概率施放。</p>
         </div>
         <div class="sys">
           <h3>技能 / 羁绊 <em>SKILL &amp; BOND</em></h3>
@@ -425,7 +429,7 @@
 
       <div class="valid">
         <span class="vlabel">验证</span>
-        <span>900 场自动战斗模拟 <b>0 异常</b> · UI 冒烟 <b>0 错误</b> · <b>29/29</b> 主动技能覆盖 · 10,000 抽实测 SSR <b>3.99%</b></span>
+        <span>随包自检记录　900 场自动战斗全部结束，平局 8 场。29 个主动技能均有触发。10,000 抽模拟中 SSR 占 3.90%。</span>
       </div>
 
       <div class="note">
@@ -442,7 +446,7 @@
       </div>
 
       <figure class="shot big">
-        <img src="images/battle.jpg" alt="布阵三国战斗界面">
+        <a href="images/battle.jpg"><img src="images/battle.jpg" alt="布阵三国战斗界面"></a>
         <figcaption class="cap">
           <b>战斗 · 火烧赤壁</b>
           <span>3×4 战场 / 行动条 / 状态图标 / 战报</span>
@@ -455,11 +459,11 @@
 
       <div class="shots2">
         <figure>
-          <div class="shot small"><img src="images/deploy.jpg" alt="布阵界面"></div>
-          <div class="cap2"><b>布阵</b> · 兵种推荐站位 + 羁绊预览</div>
+          <div class="shot small"><a href="images/deploy.jpg"><img src="images/deploy.jpg" alt="布阵界面"></a></div>
+          <div class="cap2"><b>布阵</b> · 前中后排与上阵位置</div>
         </figure>
         <figure>
-          <div class="shot small"><img src="images/heroes.jpg" alt="武将列表"></div>
+          <div class="shot small"><a href="images/heroes.jpg"><img src="images/heroes.jpg" alt="武将列表"></a></div>
           <div class="cap2"><b>武将</b> · 64 名 / 势力 / 兵种 / 稀有度</div>
         </figure>
       </div>
@@ -469,8 +473,8 @@
       </div>
 
       <div class="tech">
-        <div><b>3,390</b>行代码</div>
-        <div><b>4.3 MB</b>开源素材</div>
+        <div><b>6</b>章</div>
+        <div><b>19</b>被动技能</div>
         <div><b>900</b>场模拟 / 0 异常</div>
         <div><b>29/29</b>主动技能覆盖</div>
       </div>
@@ -479,8 +483,8 @@
   </main>
 
   <footer class="footer">
-    <div>素材：<b>CC0</b> / Public Domain / CC BY 3.0 · 来源与授权见 assets/ATTRIBUTION.md</div>
-    <div class="r">布阵三国 · 单机三国卡牌 Demo · 2026</div>
+    <div>素材：<b>CC0</b> / Public Domain / CC BY 3.0 · <a href="credits.txt">素材来源与署名</a></div>
+    <div class="r">布阵三国 · <a href="../index.html">返回作品集</a></div>
   </footer>
 
 </div>

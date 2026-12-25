@@ -1,0 +1,70 @@
+# 图片素材来源与授权 · Image Credits & Licenses
+
+本作是纯本地单机 Demo。游戏代码与数值为原创；界面中使用的图片均来自
+**公有领域（Public Domain）/ CC0** 素材，或由这些素材再合成，未使用任何商业游戏立绘。
+
+---
+
+## 1. 武将 Q 版头像（`assets/heroes/*.png`）
+
+- **基础人物素材**：*Ancient Chinese Character Pack 1* by **nessava**
+  - 来源：OpenGameArt.org
+  - 链接：https://opengameart.org/content/ancient-chinese-character-pack-1
+  - 授权：**CC0 1.0 Universal（公有领域贡献）**
+  - 原素材：8 个中国古代（汉/唐/元/清）Q 版人物，含身体、头饰、武器等分层。
+- **再创作**：本项目通过脚本 `make_portraits.py` 对基础人物进行
+  服饰换色、头肩裁切、阵营底色、胡须/雉尾等原创矢量叠加，生成 64 名武将头像。
+  再创作部分同样以 **CC0** 释出，可自由使用、修改、商用，无需署名（署名非必需，
+  但在此保留对原作者的致谢）。
+
+> 说明：CC0 素材本身不要求署名；本节署名是出于尊重与可追溯性。
+
+## 2. 背景图（`assets/bg/*.jpg`）
+
+三张背景均取自北京颐和园长廊《三国演义》题材彩绘照片，**公有领域（Public Domain）**，
+拍摄者 **shi zhao / shizhao**，经由 Wikimedia Commons 获取：
+
+| 文件 | 用途 | 原始文件 |
+|---|---|---|
+| `main.jpg` | 页面主背景 | [Romance of the Three Kingdoms at Long Corridor.jpg](https://commons.wikimedia.org/wiki/File:Romance_of_the_Three_Kingdoms_at_Long_Corridor.jpg) |
+| `battle.jpg` | 战斗场景背景 | [Romance of the Three Kingdoms 3 at Long Corridor.JPG](https://commons.wikimedia.org/wiki/File:Romance_of_the_Three_Kingdoms_3_at_Long_Corridor.JPG) |
+| `scroll.jpg` | 布阵/卷轴背景 | [Romance of the Three Kingdoms 2 at Long Corridor.jpg](https://commons.wikimedia.org/wiki/File:Romance_of_the_Three_Kingdoms_2_at_Long_Corridor.jpg) |
+
+- 授权：**Public Domain**（Wikimedia Commons 标注）。
+- 处理：本项目仅做裁切、缩放、轻微对比度/饱和度调整，并压缩为 1600×900 JPEG。
+
+## 3. 道具图标（`assets/icons/items/*.svg`、`assets/misc/wolf.svg`）
+
+- 来源：**game-icons.net**（https://game-icons.net）
+- 作者：**Lorc**（`lorc` 图标集）
+- 授权：**CC BY 3.0**（https://creativecommons.org/licenses/by/3.0/）
+- 使用方式：去掉原黑色底、改为项目主题色，作为金铢/玉璧/军令/碎片/兵法简/天书/战狼图标。
+
+具体文件：
+
+| 项目图标 | game-icons 原名 | 作者 | 授权 |
+|---|---|---|---|
+| `gold.svg` | crown-coin | Lorc | CC BY 3.0 |
+| `jade.svg` | gem-pendant | Lorc | CC BY 3.0 |
+| `junling.svg` | flying-flag | Lorc | CC BY 3.0 |
+| `frag.svg` | cracked-saber | Lorc | CC BY 3.0 |
+| `expbook.svg` | open-book | Lorc | CC BY 3.0 |
+| `tianshu.svg` | book-cover | Lorc | CC BY 3.0 |
+| `wolf.svg` | direwolf | Lorc | CC BY 3.0 |
+
+> CC BY 3.0 要求保留署名与许可链接；本文件即满足该要求。
+
+## 4. 界面 Logo（`assets/misc/logo.svg`）
+
+- 本项目原创 SVG（朱砂印章 + 「三」字），随项目以 CC0 释出。
+
+## 5. 未使用的内容
+
+- 未使用《三国杀》《三国志》等商业游戏的立绘、卡面、UI、音效或数值表。
+- 武将姓名、字、势力、生平取自《三国志》《三国演义》等公版史料。
+- 所有战斗数值、技能描述、关卡文案为本项目自设/改写。
+
+---
+
+若你打算公开发布或商用，请保留本文件与 `README.md` 中的版权说明；
+CC BY 3.0 图标需要保留作者与许可链接，CC0/PD 素材不强制署名但建议保留。
